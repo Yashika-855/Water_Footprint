@@ -1,0 +1,5 @@
+step,n_rows,note
+file as read,18925,
+after removing rows with no coordinates,18925,0 removed
+after removing duplicate locations,18925,0 removed
+after removing invalid coordinates / non-positive targets,18925,0 removed
