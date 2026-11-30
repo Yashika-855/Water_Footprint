@@ -9,21 +9,21 @@
   {
     "stage": "wf",
     "step": "cells with green+blue present",
-    "n_rows": 2353,
-    "delta": -370895,
+    "n_rows": 18977,
+    "delta": -354271,
     "note": "ocean / non-wheat cells removed"
   },
   {
     "stage": "wf",
     "step": "cells with total_wf > 0",
-    "n_rows": 2353,
+    "n_rows": 18977,
     "delta": 0,
     "note": ""
   },
   {
     "stage": "wf",
     "step": "final wheat locations",
-    "n_rows": 2353,
+    "n_rows": 18977,
     "delta": 0,
     "note": ""
   }
