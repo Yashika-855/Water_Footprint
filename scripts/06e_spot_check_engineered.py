@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 """Phase 3 / step C - verify the engineered features independently.
 
 1. Hand-check: for locations from different climates (10th / 50th / 90th latitude
@@ -7,7 +7,7 @@
 2. Range check: every row must be finite and physically plausible.
 3. Soil check: lists rows that have no soil class (all soil_ columns zero).
 
-Reads : data/processed/master_wheat_dataset_aligned.csv, data/processed/engineered_features.csv
+Reads : data/processed/master_wheat_dataset.csv, data/processed/engineered_features.csv
 Writes: results/metrics/eng_spot_check.csv, results/metrics/rows_missing_soil.csv
 Exit code 1 if any hand-check or range check fails.
 """
@@ -76,7 +76,7 @@ if __name__ == "__main__":
     cfg = load_config()
     proc = Path(cfg["paths"]["processed"])
     tbase = float(cfg.get("engineered_features", {}).get("gdd_base_c", 0.0))
-    master = load_table(proc / "master_wheat_dataset_aligned.csv").rename(
+    master = load_table(proc / "master_wheat_dataset.csv").rename(
         columns={"latitude": "lat", "longitude": "lon"})
     eng = load_table(proc / "engineered_features.csv")
     if len(master) != len(eng):
