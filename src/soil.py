@@ -96,5 +96,9 @@ def build_soil_features(cfg: dict, points: pd.DataFrame) -> pd.DataFrame:
     raw = sample_soil_polygons(points, src, cfg["soil"]["attributes"])
     out = encode_categoricals(raw, cfg["soil"]["categorical_encoding"])
     out = out.add_prefix("soil_") if not out.columns.str.startswith("soil_").all() else out
+    # carry the coordinates so stage 05 can join soil BY KEY, never by position
+    out = out.reset_index(drop=True)
+    out.insert(0, "lon", points["lon"].to_numpy())
+    out.insert(0, "lat", points["lat"].to_numpy())
     save_table(out, Path(cfg["paths"]["interim"]) / cfg["output"]["soil_table"])
     return out
