@@ -1,4 +1,4 @@
 stage,step,n_rows,delta,note
-calendar_swh_noirr,input WF locations,2353,,
-calendar_swh_noirr,after dropping cells without a calendar,2348,-5.0,5 unmatched
-calendar_swh_noirr,after requiring >=1 growing month,2348,0.0,
+calendar_swh_noirr,input WF locations,18977,,
+calendar_swh_noirr,after dropping cells without a calendar,18925,-52.0,52 unmatched
+calendar_swh_noirr,after requiring >=1 growing month,18925,0.0,

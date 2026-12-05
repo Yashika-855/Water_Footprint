@@ -1,5 +1,6 @@
 stage,step,n_rows,delta,note
-integration,WF master grid,2353,,
-integration,after crop-calendar join,2348,-5.0,
-integration,after climate join,2353,5.0,
-integration,after soil join,2353,0.0,
+integration,WF master grid,18977,,
+integration,after crop-calendar join (keyed),18925,-52.0,52 WF cells without a wheat calendar removed; listed in integration_unmatched_calendar.csv
+integration,after climate join (keyed),18925,0.0,"0 cells had no climate row (kept as NaN, handled in Module 8)"
+integration,after soil join (keyed),18925,0.0,"0 cells had no soil row (kept as NaN, handled in Module 8)"
+integration,final integrated master,18925,0.0,
