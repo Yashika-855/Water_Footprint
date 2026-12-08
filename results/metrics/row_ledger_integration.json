@@ -2,28 +2,35 @@
   {
     "stage": "integration",
     "step": "WF master grid",
-    "n_rows": 2353,
+    "n_rows": 18977,
     "delta": null,
     "note": ""
   },
   {
     "stage": "integration",
-    "step": "after crop-calendar join",
-    "n_rows": 2348,
-    "delta": -5,
-    "note": ""
+    "step": "after crop-calendar join (keyed)",
+    "n_rows": 18925,
+    "delta": -52,
+    "note": "52 WF cells without a wheat calendar removed; listed in integration_unmatched_calendar.csv"
   },
   {
     "stage": "integration",
-    "step": "after climate join",
-    "n_rows": 2353,
-    "delta": 5,
-    "note": ""
+    "step": "after climate join (keyed)",
+    "n_rows": 18925,
+    "delta": 0,
+    "note": "0 cells had no climate row (kept as NaN, handled in Module 8)"
   },
   {
     "stage": "integration",
-    "step": "after soil join",
-    "n_rows": 2353,
+    "step": "after soil join (keyed)",
+    "n_rows": 18925,
+    "delta": 0,
+    "note": "0 cells had no soil row (kept as NaN, handled in Module 8)"
+  },
+  {
+    "stage": "integration",
+    "step": "final integrated master",
+    "n_rows": 18925,
     "delta": 0,
     "note": ""
   }

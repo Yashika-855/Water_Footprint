@@ -1,0 +1,233 @@
+feature,description,source,unit,dtype
+lat,Grid-cell centre latitude,"Mialyk et al. WF grid, 5×5 block mean of 5′ cells (≈0.417°)",degrees,float64
+lon,Grid-cell centre longitude,"Mialyk et al. WF grid, 5×5 block mean of 5′ cells (≈0.417°)",degrees,float64
+green_wf,"Green WF, 2010–2019 mean",Mialyk et al. (ACEA) unit WF,m³/t,float64
+blue_wf,"Blue WF, 2010–2019 mean",Mialyk et al. (ACEA) unit WF,m³/t,float64
+total_wf,"Total WF, 2010–2019 mean",Mialyk et al. (ACEA) unit WF,m³/t,float64
+planting_doy,Planting day of year,GGCMI Phase 3 crop calendar (0.5°),day of year,float64
+maturity_doy,Maturity day of year,GGCMI Phase 3 crop calendar (0.5°),day of year,float64
+wheat_type,Crop-calendar file selected for this record,GGCMI Phase 3 file name code,category,str
+water_system,Crop-calendar file selected for this record,GGCMI Phase 3 file name code,category,str
+irrigation,Crop-calendar file selected for this record,GGCMI Phase 3 file name code,category,str
+cultdays_m01,Cultivation days in month 1,Derived from GGCMI calendar,days,float64
+cultdays_m02,Cultivation days in month 2,Derived from GGCMI calendar,days,float64
+cultdays_m03,Cultivation days in month 3,Derived from GGCMI calendar,days,float64
+cultdays_m04,Cultivation days in month 4,Derived from GGCMI calendar,days,float64
+cultdays_m05,Cultivation days in month 5,Derived from GGCMI calendar,days,float64
+cultdays_m06,Cultivation days in month 6,Derived from GGCMI calendar,days,float64
+cultdays_m07,Cultivation days in month 7,Derived from GGCMI calendar,days,float64
+cultdays_m08,Cultivation days in month 8,Derived from GGCMI calendar,days,float64
+cultdays_m09,Cultivation days in month 9,Derived from GGCMI calendar,days,float64
+cultdays_m10,Cultivation days in month 10,Derived from GGCMI calendar,days,float64
+cultdays_m11,Cultivation days in month 11,Derived from GGCMI calendar,days,float64
+cultdays_m12,Cultivation days in month 12,Derived from GGCMI calendar,days,float64
+grow_m01,1 if month 1 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m02,1 if month 2 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m03,1 if month 3 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m04,1 if month 4 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m05,1 if month 5 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m06,1 if month 6 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m07,1 if month 7 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m08,1 if month 8 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m09,1 if month 9 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m10,1 if month 10 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m11,1 if month 11 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+grow_m12,1 if month 12 has > 7 cultivation days,Derived (seven-day rule),0/1,float64
+n_growing_months,Months with > 7 cultivation days (seven-day rule),Derived from GGCMI calendar,count,float64
+season_length_days,Number of cultivation days (sum over months),Derived from GGCMI calendar,days,float64
+pr_m01,"Precipitation, month 1 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m02,"Precipitation, month 2 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m03,"Precipitation, month 3 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m04,"Precipitation, month 4 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m05,"Precipitation, month 5 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m06,"Precipitation, month 6 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m07,"Precipitation, month 7 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m08,"Precipitation, month 8 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m09,"Precipitation, month 9 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m10,"Precipitation, month 10 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m11,"Precipitation, month 11 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+pr_m12,"Precipitation, month 12 (monthly sum, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",mm/month,float64
+sfcWind_m01,"Wind speed, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m02,"Wind speed, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m03,"Wind speed, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m04,"Wind speed, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m05,"Wind speed, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m06,"Wind speed, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m07,"Wind speed, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m08,"Wind speed, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m09,"Wind speed, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m10,"Wind speed, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m11,"Wind speed, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+sfcWind_m12,"Wind speed, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",m/s,float64
+tasmin_m01,"Min temperature, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m02,"Min temperature, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m03,"Min temperature, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m04,"Min temperature, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m05,"Min temperature, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m06,"Min temperature, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m07,"Min temperature, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m08,"Min temperature, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m09,"Min temperature, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m10,"Min temperature, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m11,"Min temperature, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmin_m12,"Min temperature, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m01,"Max temperature, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m02,"Max temperature, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m03,"Max temperature, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m04,"Max temperature, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m05,"Max temperature, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m06,"Max temperature, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m07,"Max temperature, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m08,"Max temperature, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m09,"Max temperature, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m10,"Max temperature, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m11,"Max temperature, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+tasmax_m12,"Max temperature, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",°C,float64
+hurs_m01,"Relative humidity, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m02,"Relative humidity, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m03,"Relative humidity, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m04,"Relative humidity, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m05,"Relative humidity, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m06,"Relative humidity, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m07,"Relative humidity, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m08,"Relative humidity, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m09,"Relative humidity, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m10,"Relative humidity, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m11,"Relative humidity, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+hurs_m12,"Relative humidity, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",%,float64
+rsds_m01,"Shortwave radiation, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m02,"Shortwave radiation, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m03,"Shortwave radiation, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m04,"Shortwave radiation, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m05,"Shortwave radiation, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m06,"Shortwave radiation, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m07,"Shortwave radiation, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m08,"Shortwave radiation, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m09,"Shortwave radiation, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m10,"Shortwave radiation, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m11,"Shortwave radiation, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+rsds_m12,"Shortwave radiation, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",W/m²,float64
+ps_m01,"Surface pressure, month 1 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m02,"Surface pressure, month 2 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m03,"Surface pressure, month 3 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m04,"Surface pressure, month 4 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m05,"Surface pressure, month 5 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m06,"Surface pressure, month 6 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m07,"Surface pressure, month 7 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m08,"Surface pressure, month 8 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m09,"Surface pressure, month 9 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m10,"Surface pressure, month 10 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m11,"Surface pressure, month 11 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+ps_m12,"Surface pressure, month 12 (monthly mean, mean over years)","GSWP3-W5E5 (ISIMIP3a obsclim, 0.5°)",Pa,float64
+soil_DOMSOI_Af,Dominant soil unit = Af (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ag,Dominant soil unit = Ag (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ah,Dominant soil unit = Ah (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ao,Dominant soil unit = Ao (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ap,Dominant soil unit = Ap (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bc,Dominant soil unit = Bc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bd,Dominant soil unit = Bd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Be,Dominant soil unit = Be (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bf,Dominant soil unit = Bf (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bg,Dominant soil unit = Bg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bh,Dominant soil unit = Bh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bk,Dominant soil unit = Bk (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bv,Dominant soil unit = Bv (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Bx,Dominant soil unit = Bx (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_C,Dominant soil unit = C (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Cg,Dominant soil unit = Cg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ch,Dominant soil unit = Ch (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ck,Dominant soil unit = Ck (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Cl,Dominant soil unit = Cl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_DS,Dominant soil unit = DS (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Dd,Dominant soil unit = Dd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_De,Dominant soil unit = De (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Dg,Dominant soil unit = Dg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_E,Dominant soil unit = E (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fa,Dominant soil unit = Fa (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fh,Dominant soil unit = Fh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fo,Dominant soil unit = Fo (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fp,Dominant soil unit = Fp (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fr,Dominant soil unit = Fr (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Fx,Dominant soil unit = Fx (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_G,Dominant soil unit = G (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_GL,Dominant soil unit = GL (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Gc,Dominant soil unit = Gc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Gd,Dominant soil unit = Gd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ge,Dominant soil unit = Ge (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Gh,Dominant soil unit = Gh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Gm,Dominant soil unit = Gm (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Hc,Dominant soil unit = Hc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Hg,Dominant soil unit = Hg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Hh,Dominant soil unit = Hh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Hl,Dominant soil unit = Hl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_I,Dominant soil unit = I (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_J,Dominant soil unit = J (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Jc,Dominant soil unit = Jc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Jd,Dominant soil unit = Jd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Je,Dominant soil unit = Je (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Jt,Dominant soil unit = Jt (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_K,Dominant soil unit = K (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Kh,Dominant soil unit = Kh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Kk,Dominant soil unit = Kk (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Kl,Dominant soil unit = Kl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_La,Dominant soil unit = La (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lc,Dominant soil unit = Lc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lf,Dominant soil unit = Lf (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lg,Dominant soil unit = Lg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lk,Dominant soil unit = Lk (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lo,Dominant soil unit = Lo (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lp,Dominant soil unit = Lp (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Lv,Dominant soil unit = Lv (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Mg,Dominant soil unit = Mg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Mo,Dominant soil unit = Mo (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_ND,Dominant soil unit = ND (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Nd,Dominant soil unit = Nd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ne,Dominant soil unit = Ne (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_O,Dominant soil unit = O (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Od,Dominant soil unit = Od (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Oe,Dominant soil unit = Oe (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ox,Dominant soil unit = Ox (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Pg,Dominant soil unit = Pg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ph,Dominant soil unit = Ph (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Pl,Dominant soil unit = Pl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Po,Dominant soil unit = Po (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Qa,Dominant soil unit = Qa (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Qc,Dominant soil unit = Qc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Qf,Dominant soil unit = Qf (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ql,Dominant soil unit = Ql (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_RK,Dominant soil unit = RK (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Rc,Dominant soil unit = Rc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Rd,Dominant soil unit = Rd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Re,Dominant soil unit = Re (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_ST,Dominant soil unit = ST (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Sm,Dominant soil unit = Sm (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_So,Dominant soil unit = So (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Th,Dominant soil unit = Th (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Tm,Dominant soil unit = Tm (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_To,Dominant soil unit = To (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Tv,Dominant soil unit = Tv (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_U,Dominant soil unit = U (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_V,Dominant soil unit = V (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Vc,Dominant soil unit = Vc (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Vp,Dominant soil unit = Vp (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_WR,Dominant soil unit = WR (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Wd,Dominant soil unit = Wd (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_We,Dominant soil unit = We (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Wm,Dominant soil unit = Wm (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Ws,Dominant soil unit = Ws (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_X,Dominant soil unit = X (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Xh,Dominant soil unit = Xh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Xk,Dominant soil unit = Xk (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Xl,Dominant soil unit = Xl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Xy,Dominant soil unit = Xy (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Y,Dominant soil unit = Y (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Yh,Dominant soil unit = Yh (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Yk,Dominant soil unit = Yk (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Yl,Dominant soil unit = Yl (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Yt,Dominant soil unit = Yt (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Yy,Dominant soil unit = Yy (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Z,Dominant soil unit = Z (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Zg,Dominant soil unit = Zg (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Zm,Dominant soil unit = Zm (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Zo,Dominant soil unit = Zo (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64
+soil_DOMSOI_Zt,Dominant soil unit = Zt (one-hot),FAO/UNESCO DSMW (DOMSOI),0/1,int64

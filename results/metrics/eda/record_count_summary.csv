@@ -1,0 +1,20 @@
+stage,step,n_rows,delta,note
+alignment_repair,master as delivered,2353,,
+alignment_repair,"ghost rows removed, climate+soil re-attached by offset",2348,-5.0,"5 unmatched locations dropped (positions [1115, 1425, 1430, 1970, 2232])"
+calendar_swh_noirr,input WF locations,18977,,
+calendar_swh_noirr,after dropping cells without a calendar,18925,-52.0,52 unmatched
+calendar_swh_noirr,after requiring >=1 growing month,18925,0.0,
+integration,WF master grid,18977,,
+integration,after crop-calendar join (keyed),18925,-52.0,52 WF cells without a wheat calendar removed; listed in integration_unmatched_calendar.csv
+integration,after climate join (keyed),18925,0.0,"0 cells had no climate row (kept as NaN, handled in Module 8)"
+integration,after soil join (keyed),18925,0.0,"0 cells had no soil row (kept as NaN, handled in Module 8)"
+integration,final integrated master,18925,0.0,
+preprocess,initial observations,2353,,
+preprocess,after duplicate removal,2350,-3.0,
+preprocess,after coordinate validation,2348,-2.0,
+preprocess,after valid total_wf,2348,0.0,
+preprocess,after incomplete-record removal,2348,0.0,"matches the paper's 17,897 -> 17,552 step"
+wf,cells after 5x5 coarsening,373248,,
+wf,cells with green+blue present,18977,-354271.0,ocean / non-wheat cells removed
+wf,cells with total_wf > 0,18977,0.0,
+wf,final wheat locations,18977,0.0,

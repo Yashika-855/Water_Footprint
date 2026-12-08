@@ -2,21 +2,21 @@
   {
     "stage": "calendar_swh_noirr",
     "step": "input WF locations",
-    "n_rows": 2353,
+    "n_rows": 18977,
     "delta": null,
     "note": ""
   },
   {
     "stage": "calendar_swh_noirr",
     "step": "after dropping cells without a calendar",
-    "n_rows": 2348,
-    "delta": -5,
-    "note": "5 unmatched"
+    "n_rows": 18925,
+    "delta": -52,
+    "note": "52 unmatched"
   },
   {
     "stage": "calendar_swh_noirr",
     "step": "after requiring >=1 growing month",
-    "n_rows": 2348,
+    "n_rows": 18925,
     "delta": 0,
     "note": ""
   }

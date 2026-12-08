@@ -1,0 +1,156 @@
+{
+  "n_locations": 18925,
+  "Q1_spearman_rain_vs_green": 0.10950970977680857,
+  "Q1_green_median_rises_in_every_rain_quintile": false,
+  "Q1_lat_bands_with_negative_rain_green_rho": [
+    "30..40",
+    "50..60"
+  ],
+  "Q2_top_weather_vs_green(spearman)": {
+    "tmax_gs": 0.185,
+    "tmean_gs": 0.161,
+    "rsds_gs": 0.132,
+    "tmin_gs": 0.118,
+    "pr_gs_total": 0.11
+  },
+  "Q3_max_abs_spearman_green_wf": 0.185,
+  "Q3_max_mutual_information_green_wf": 0.614,
+  "Q3_share_below_10_m3_t_green_wf": 0.004,
+  "Q3_max_abs_spearman_blue_wf": 0.689,
+  "Q3_max_mutual_information_blue_wf": 0.521,
+  "Q3_share_below_10_m3_t_blue_wf": 0.085,
+  "Q3_max_abs_spearman_total_wf": 0.521,
+  "Q3_max_mutual_information_total_wf": 0.613,
+  "Q3_share_below_10_m3_t_total_wf": 0.0,
+  "Q4_soil_kruskal_p": {
+    "green_wf": 0.0,
+    "blue_wf": 0.0,
+    "total_wf": 0.0
+  },
+  "Q4_eta2_soil_vs_latband": {
+    "green_wf": [
+      0.074,
+      0.042
+    ],
+    "blue_wf": [
+      0.305,
+      0.182
+    ],
+    "total_wf": [
+      0.219,
+      0.108
+    ]
+  },
+  "Q5_green_median_range_across_lat_bands": [
+    455.0,
+    3238.0
+  ],
+  "Q6_n_outliers": {
+    "green_wf": 1496,
+    "blue_wf": 413,
+    "total_wf": 743
+  },
+  "Q6_max_change_in_pearson_when_outliers_removed": 0.083,
+  "Q6_collinear_pairs_abs_rho_ge_0.8": 4
+}
+
+===== Spearman by predictor
+target              blue_wf  green_wf  total_wf
+predictor                                      
+hurs_gs              -0.690    -0.100    -0.520
+lat                  -0.310    -0.060    -0.250
+lon                   0.040    -0.090    -0.070
+maturity_doy          0.040     0.100     0.100
+n_growing_months      0.310     0.120     0.270
+planting_doy          0.070    -0.020     0.040
+pr_annual            -0.640    -0.030    -0.440
+pr_gs_cv              0.540     0.020     0.350
+pr_gs_total          -0.560     0.110    -0.270
+ps_gs                -0.260    -0.110    -0.250
+rsds_gs               0.320     0.130     0.350
+season_length_days    0.260     0.160     0.280
+tmax_gs               0.380     0.190     0.440
+tmean_gs              0.280     0.160     0.360
+tmin_gs               0.160     0.120     0.250
+wind_gs               0.190     0.010     0.150
+
+===== target_summary
+  target      count      mean       std     min      5%     25%       50%       75%       95%        max  skew  skew_log10  share_below_10_m3_t
+green_wf 18,925.000 1,503.595 2,316.969   0.182 174.579 558.443   881.531 1,431.065 4,974.281 26,099.885 5.054      -0.762                0.004
+ blue_wf 18,925.000   516.909   934.391   0.000   4.828  54.970   233.398   595.350 1,941.186 17,184.365 5.883      -0.917                0.085
+total_wf 18,925.000 2,020.504 2,676.684 193.024 513.615 823.167 1,179.725 2,006.686 6,475.454 31,025.140 4.477       1.022                0.000
+
+===== rainfall_quintiles_vs_wf
+  rainfall_quintile    n  rain_median_mm  green_median  green_q25  green_q75  blue_median  green_median_increases_vs_previous
+    (0.027, 85.441] 3785          32.083       603.336    214.638  1,983.456      698.776                               False
+  (85.441, 189.403] 3785         137.693       945.741    569.722  1,711.343      355.719                                True
+  (189.403, 274.16] 3785         233.892       884.138    606.629  1,283.110      148.424                               False
+  (274.16, 420.081] 3785         323.010       785.428    589.551  1,131.313       98.334                               False
+(420.081, 3545.858] 3785         543.400       991.643    734.058  1,414.429       64.646                                True
+
+===== latitude_band_summary
+lat_band    n  rho_rain_vs_green  median_green  median_blue  median_total
+-50..-40  113              0.459       455.161       32.073       492.822
+-40..-30 1164              0.355       925.080      231.677     1,227.293
+-30..-20  967              0.203     1,334.839      353.372     1,627.866
+-20..-10  294              0.096     1,832.482      541.037     2,602.978
+   0..10  119              0.266     1,371.060        1.265     1,373.287
+  10..20  571              0.171       711.065      844.661     2,359.074
+  20..30 2428              0.327       607.018      533.409     1,426.332
+  30..40 5099             -0.024       977.145      316.926     1,443.877
+  40..50 4914              0.027       859.335      151.443     1,042.339
+  50..60 2969             -0.320       810.157       81.696       987.994
+  60..70  279              0.063       521.057       23.263       564.098
+
+===== soil_group_tests
+  target  n_groups     n  kruskal_H  p_value  eta2_soil_group  eta2_latitude_band_for_comparison
+green_wf        26 18378  1,861.573    0.000            0.074                              0.042
+ blue_wf        26 18378  6,480.244    0.000            0.305                              0.182
+total_wf        26 18378  4,630.178    0.000            0.219                              0.108
+
+===== outlier_summary
+  target  lower_fence_m3_t  upper_fence_m3_t  n_mild_or_worse  n_extreme  n_high  n_low
+green_wf           136.131         5,870.567             1496        209     740    756
+ blue_wf             1.542        21,219.843              413         16       0    413
+total_wf           216.272         7,637.766              743          2     723     20
+
+===== outlier_effect_on_correlation
+  target   predictor  pearson_all  pearson_without_outliers  spearman_all  spearman_without_outliers
+green_wf pr_gs_total       -0.094                    -0.011         0.110                      0.079
+green_wf    tmean_gs        0.115                     0.163         0.161                      0.204
+green_wf     rsds_gs        0.116                     0.154         0.132                      0.179
+green_wf     hurs_gs       -0.212                    -0.207        -0.102                     -0.161
+ blue_wf pr_gs_total       -0.293                    -0.292        -0.560                     -0.556
+ blue_wf    tmean_gs        0.359                     0.363         0.281                      0.290
+ blue_wf     rsds_gs        0.264                     0.259         0.322                      0.310
+ blue_wf     hurs_gs       -0.519                    -0.515        -0.689                     -0.680
+total_wf pr_gs_total       -0.184                    -0.159        -0.267                     -0.226
+total_wf    tmean_gs        0.225                     0.269         0.363                      0.359
+total_wf     rsds_gs        0.193                     0.242         0.355                      0.349
+total_wf     hurs_gs       -0.365                    -0.403        -0.521                     -0.492
+
+===== mutual_information_vs_log10_targets
+         predictor  green_wf  blue_wf  total_wf
+               lat     0.350    0.318     0.352
+               lon     0.614    0.521     0.613
+      planting_doy     0.371    0.331     0.338
+      maturity_doy     0.453    0.383     0.394
+season_length_days     0.392    0.309     0.328
+  n_growing_months     0.152    0.105     0.116
+       pr_gs_total     0.277    0.317     0.188
+          pr_gs_cv     0.190    0.241     0.159
+         pr_annual     0.417    0.414     0.285
+          tmean_gs     0.219    0.244     0.234
+           tmax_gs     0.261    0.275     0.267
+           tmin_gs     0.178    0.196     0.184
+           hurs_gs     0.299    0.407     0.281
+           wind_gs     0.119    0.127     0.113
+           rsds_gs     0.253    0.274     0.250
+             ps_gs     0.144    0.132     0.128
+
+===== multicollinearity_pairs_abs_rho_ge_0_8
+                 a                b   rho
+          tmean_gs          tmax_gs 0.970
+          tmean_gs          tmin_gs 0.963
+season_length_days n_growing_months 0.898
+           tmax_gs          tmin_gs 0.874

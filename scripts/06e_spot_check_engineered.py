@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 """Phase 3 / step C - verify the engineered features independently.
 
 1. Hand-check: for locations from different climates (10th / 50th / 90th latitude

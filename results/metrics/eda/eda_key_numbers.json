@@ -1,0 +1,55 @@
+{
+  "n_locations": 18925,
+  "Q1_spearman_rain_vs_green": 0.10950970977680857,
+  "Q1_green_median_rises_in_every_rain_quintile": false,
+  "Q1_lat_bands_with_negative_rain_green_rho": [
+    "30..40",
+    "50..60"
+  ],
+  "Q2_top_weather_vs_green(spearman)": {
+    "tmax_gs": 0.185,
+    "tmean_gs": 0.161,
+    "rsds_gs": 0.132,
+    "tmin_gs": 0.118,
+    "pr_gs_total": 0.11
+  },
+  "Q3_max_abs_spearman_green_wf": 0.185,
+  "Q3_max_mutual_information_green_wf": 0.614,
+  "Q3_share_below_10_m3_t_green_wf": 0.004,
+  "Q3_max_abs_spearman_blue_wf": 0.689,
+  "Q3_max_mutual_information_blue_wf": 0.521,
+  "Q3_share_below_10_m3_t_blue_wf": 0.085,
+  "Q3_max_abs_spearman_total_wf": 0.521,
+  "Q3_max_mutual_information_total_wf": 0.613,
+  "Q3_share_below_10_m3_t_total_wf": 0.0,
+  "Q4_soil_kruskal_p": {
+    "green_wf": 0.0,
+    "blue_wf": 0.0,
+    "total_wf": 0.0
+  },
+  "Q4_eta2_soil_vs_latband": {
+    "green_wf": [
+      0.074,
+      0.042
+    ],
+    "blue_wf": [
+      0.305,
+      0.182
+    ],
+    "total_wf": [
+      0.219,
+      0.108
+    ]
+  },
+  "Q5_green_median_range_across_lat_bands": [
+    455.0,
+    3238.0
+  ],
+  "Q6_n_outliers": {
+    "green_wf": 1496,
+    "blue_wf": 413,
+    "total_wf": 743
+  },
+  "Q6_max_change_in_pearson_when_outliers_removed": 0.083,
+  "Q6_collinear_pairs_abs_rho_ge_0.8": 4
+}
