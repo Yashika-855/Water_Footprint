@@ -1,0 +1,5 @@
+feature_a,feature_b,pearson_r
+sfcWind_m02,hurs_m02,0.9019784555233107
+rsds_m04,ps_m04,0.9579662236610207
+sfcWind_m10,ps_m10,0.9533472551919124
+tasmax_m09,rsds_m09,0.9806334722587722
