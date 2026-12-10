@@ -1,0 +1,5 @@
+feature_a,feature_b,pearson_r
+hurs_m11,ps_m11,0.9820979676249926
+n_growing_months,season_length_days,0.9442673675107608
+sfcWind_m11,ps_m11,0.937197146075348
+sfcWind_m10,hurs_m10,0.9007856794602924

@@ -1,0 +1,61 @@
+target,order,feature,source,pearson_r,rank_pearson,rank_mi,rank_xgb
+green_wf,1,gs_et0_total,engineered,0.2719445525754614,1.0,13.0,1.0
+green_wf,2,hurs_m11,climate (monthly),0.0235123332956188,100.0,93.0,2.0
+green_wf,3,tasmax_m10,climate (monthly),0.12500654295481473,24.0,76.0,3.0
+green_wf,4,sfcWind_m02,climate (monthly),0.0021799365961945004,191.0,77.0,4.0
+green_wf,5,n_growing_months,crop calendar / other,0.2385601440308409,3.0,46.0,5.0
+green_wf,6,sfcWind_m11,climate (monthly),0.058805045746969695,59.0,95.0,6.0
+green_wf,7,tasmax_m04,climate (monthly),0.10969727954021684,36.0,42.0,7.0
+green_wf,8,pr_m11,climate (monthly),0.027515036808882513,88.0,91.0,8.0
+green_wf,9,sfcWind_m10,climate (monthly),0.2090293654262199,10.0,96.0,10.0
+green_wf,10,pr_m10,climate (monthly),0.049228942234968466,65.0,85.0,11.0
+green_wf,11,ps_m12,climate (monthly),-0.001217608144467041,199.0,94.0,12.0
+green_wf,12,maturity_doy,crop calendar / other,0.11213920780886077,33.0,2.0,13.0
+green_wf,13,hurs_m03,climate (monthly),0.0018306094978492267,196.0,48.0,14.0
+green_wf,14,hurs_m09,climate (monthly),0.1584522657385445,16.0,49.0,15.0
+green_wf,15,soil_DOMSOI_Zg,soil,0.00036102853469782063,207.0,188.0,17.0
+green_wf,16,soil_DOMSOI_Yk,soil,0.13337465276290786,19.0,101.0,18.0
+green_wf,17,soil_DOMSOI_Xk,soil,0.06547546773860966,55.0,114.0,19.0
+green_wf,18,rsds_m07,climate (monthly),0.09050102343891044,43.0,21.0,21.0
+green_wf,19,hurs_m06,climate (monthly),-0.1111836237851417,34.0,6.0,22.0
+green_wf,20,gs_tmax_peak,engineered,0.17576953979106813,14.0,23.0,23.0
+blue_wf,1,gs_tmax_peak,engineered,0.4684019536967927,2.0,16.0,1.0
+blue_wf,2,sfcWind_m03,climate (monthly),0.1643666537801795,35.0,86.0,2.0
+blue_wf,3,tasmax_m03,climate (monthly),0.10578560617616209,55.0,75.0,3.0
+blue_wf,4,tasmax_m06,climate (monthly),0.17585118813575998,34.0,20.0,4.0
+blue_wf,5,gs_aridity_index,engineered,-0.3497018592532247,7.0,2.0,6.0
+blue_wf,6,n_growing_months,crop calendar / other,0.20367995055406182,27.0,67.0,7.0
+blue_wf,7,sfcWind_m02,climate (monthly),0.11386503094283863,51.0,79.0,8.0
+blue_wf,8,sfcWind_m04,climate (monthly),0.18621685218369566,31.0,78.0,9.0
+blue_wf,9,gs_hurs_mean,engineered,-0.5183215769279623,1.0,3.0,10.0
+blue_wf,10,gs_wind_mean,engineered,0.2672540074444781,15.0,41.0,11.0
+blue_wf,11,maturity_doy,crop calendar / other,0.03559691952401077,115.0,4.0,12.0
+blue_wf,12,tasmax_m04,climate (monthly),0.18062740877781175,33.0,69.0,14.0
+blue_wf,13,gs_tmean,engineered,0.3552399219441573,6.0,29.0,15.0
+blue_wf,14,ps_m09,climate (monthly),0.21813878941847095,24.0,66.0,16.0
+blue_wf,15,tasmin_m09,climate (monthly),0.3120901317288288,9.0,45.0,18.0
+blue_wf,16,planting_doy,crop calendar / other,0.08961023758873254,63.0,11.0,22.0
+blue_wf,17,hurs_m05,climate (monthly),-0.2985801553081228,11.0,5.0,24.0
+blue_wf,18,tasmax_m10,climate (monthly),0.15946485858479603,37.0,53.0,25.0
+blue_wf,19,tasmin_m08,climate (monthly),0.13138579155977745,43.0,30.0,26.0
+blue_wf,20,gs_et0_total,engineered,0.423826132601178,4.0,21.0,27.0
+total_wf,1,gs_et0_total,engineered,0.38323506109410727,1.0,7.0,1.0
+total_wf,2,sfcWind_m02,climate (monthly),0.0416584900342762,83.0,76.0,2.0
+total_wf,3,sfcWind_m11,climate (monthly),0.08439802759368359,54.0,91.0,3.0
+total_wf,4,gs_pr_total,engineered,-0.18367589904746487,24.0,31.0,4.0
+total_wf,5,rsds_m04,climate (monthly),0.16069685763610472,35.0,33.0,5.0
+total_wf,6,n_growing_months,crop calendar / other,0.27746516860166237,8.0,62.0,6.0
+total_wf,7,tasmin_m06,climate (monthly),0.18648015875117993,23.0,27.0,9.0
+total_wf,8,sfcWind_m10,climate (monthly),0.22799312864457322,14.0,96.0,10.0
+total_wf,9,gs_gdd,engineered,0.35372882440780107,3.0,15.0,11.0
+total_wf,10,tasmin_m10,climate (monthly),0.1134499136845598,45.0,77.0,12.0
+total_wf,11,tasmax_m09,climate (monthly),0.28547933939006437,6.0,60.0,13.0
+total_wf,12,gs_hurs_mean,engineered,-0.36416041442177055,2.0,10.0,14.0
+total_wf,13,pr_m10,climate (monthly),0.03666708520249675,87.0,88.0,15.0
+total_wf,14,gs_tmax_peak,engineered,0.31562814501770364,4.0,5.0,16.0
+total_wf,15,hurs_m11,climate (monthly),0.031595240600454835,96.0,93.0,17.0
+total_wf,16,soil_DOMSOI_Xk,soil,0.06015881569912552,71.0,126.0,20.0
+total_wf,17,maturity_doy,crop calendar / other,0.10941802026112266,46.0,2.0,21.0
+total_wf,18,pr_m11,climate (monthly),0.009863781203422134,158.0,95.0,23.0
+total_wf,19,hurs_m09,climate (monthly),0.1770776684727593,28.0,52.0,25.0
+total_wf,20,hurs_m05,climate (monthly),-0.17824970955434946,27.0,20.0,26.0
