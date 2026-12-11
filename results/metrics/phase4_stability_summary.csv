@@ -1,0 +1,4 @@
+target,repeats,features_ever_selected,stable_core_all_repeats,selected_in_majority,mean_pairwise_overlap_jaccard
+green_wf,5,44,4,17,0.343
+blue_wf,5,36,7,17,0.474
+total_wf,5,41,6,16,0.418

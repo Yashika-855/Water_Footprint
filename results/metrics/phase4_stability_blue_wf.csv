@@ -1,0 +1,37 @@
+feature,times_selected,repeats,frequency,source,stable_core
+gs_tmax_peak,5,5,1.0,engineered,True
+sfcWind_m03,5,5,1.0,climate (monthly),True
+gs_aridity_index,5,5,1.0,engineered,True
+sfcWind_m02,5,5,1.0,climate (monthly),True
+gs_hurs_mean,5,5,1.0,engineered,True
+n_growing_months,5,5,1.0,crop calendar / other,True
+sfcWind_m05,5,5,1.0,climate (monthly),True
+tasmax_m06,4,5,0.8,climate (monthly),False
+gs_wind_mean,4,5,0.8,engineered,False
+maturity_doy,4,5,0.8,crop calendar / other,False
+hurs_m05,4,5,0.8,climate (monthly),False
+gs_tmean,4,5,0.8,engineered,False
+tasmin_m09,4,5,0.8,climate (monthly),False
+tasmin_m03,3,5,0.6,climate (monthly),False
+rsds_m04,3,5,0.6,climate (monthly),False
+tasmin_m04,3,5,0.6,climate (monthly),False
+ps_m09,3,5,0.6,climate (monthly),False
+sfcWind_m04,2,5,0.4,climate (monthly),False
+pr_m12,2,5,0.4,climate (monthly),False
+tasmax_m04,2,5,0.4,climate (monthly),False
+rsds_m09,2,5,0.4,climate (monthly),False
+tasmax_m02,2,5,0.4,climate (monthly),False
+sfcWind_m11,2,5,0.4,climate (monthly),False
+sfcWind_m01,2,5,0.4,climate (monthly),False
+hurs_m03,2,5,0.4,climate (monthly),False
+gs_gdd,2,5,0.4,engineered,False
+planting_doy,2,5,0.4,crop calendar / other,False
+hurs_m01,1,5,0.2,climate (monthly),False
+soil_DOMSOI_Vc,1,5,0.2,soil,False
+tasmax_m07,1,5,0.2,climate (monthly),False
+tasmax_m10,1,5,0.2,climate (monthly),False
+soil_DOMSOI_Xy,1,5,0.2,soil,False
+gs_et0_total,1,5,0.2,engineered,False
+tasmax_m03,1,5,0.2,climate (monthly),False
+soil_DOMSOI_Y,1,5,0.2,soil,False
+hurs_m12,1,5,0.2,climate (monthly),False
