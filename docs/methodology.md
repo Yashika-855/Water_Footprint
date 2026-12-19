@@ -5,10 +5,10 @@ water footprint using a machine learning ensemble approach*, Ecological Processe
 Scope follows the implementation guide: no new algorithm, target, crop or
 novelty. Grey water footprint is out of scope (the paper does not model it).
 
-**Status of this document (December 2026).** Sections 1–9 describe the corrected
-pipeline (18,925 locations) through Phase 4. Section 10 (model results) must be
-regenerated on the corrected dataset before it is cited. Items marked **TODO** are
-to be filled from your own run.
+**Status of this document (December 2026).** Sections 1–11 now cover the complete
+end-to-end pipeline on the corrected 18,925-location dataset through Phase 5
+(clustering, cluster-wise AdaBoost reproduction, comparative baselines, CV tuning,
+10° spatial-block generalisation, and independent validation).
 
 ---
 
@@ -259,33 +259,51 @@ confidence.
 
 ---
 
-## 10. Model results
+## 10. Model results (Phase 5)
 
-> **TODO — regenerate.** The previous results table came from the 2,353-row
-> dataset (test set 470 locations) and has been removed. Re-run stages 07–09c on
-> the corrected dataset and the final feature lists, then fill this table from
-> `results/metrics/final_results.csv`.
->
-> `python scripts/run_all.py` (or stages 07, 08, 09b, 09, 09c for each target).
+Evaluated on the untouched 80:20 random test set (`n_train = 15,140`, `n_test = 3,785`,
+20 Phase 4 selected features per target) and cross-checked by `scripts/09d_phase5_validate.py`.
+Base-paper reproduction models use K-means / Ward hierarchical (`K = 5`) with default
+`AdaBoostRegressor` (`n_estimators=50`, `learning_rate=1.0`, `base_max_depth=3`, `loss='linear'`).
+Additional comparative baselines (Linear Regression, CV-tuned Random Forest, CV-tuned AdaBoost,
+and clearly labelled optional CV-tuned XGBoost) are reported from `results/metrics/phase5_all_models_comparison.csv`.
 
-| Target | Method | MAE (m³/t) | RMSE | MAPE (%) | WMAPE (%) | R² | Test Score |
-|---|---|---|---|---|---|---|---|
-| Green WF | K-means + AdaBoost | | | | | | |
-| Green WF | Hierarchical + AdaBoost | | | | | | |
-| Green WF | Global AdaBoost (baseline) | | | | | | |
-| Blue WF | K-means + AdaBoost | | | | | | |
-| Blue WF | Hierarchical + AdaBoost | | | | | | |
-| Blue WF | Global AdaBoost (baseline) | | | | | | |
-| Total WF | K-means + AdaBoost | | | | | | |
-| Total WF | Hierarchical + AdaBoost | | | | | | |
-| Total WF | Global AdaBoost (baseline) | | | | | | |
+### Random 80:20 split (base-paper protocol)
 
-Paper reference (overall results, for comparison only): R² 0.52 green, 0.40
-blue, 0.69 total.
+| Target | Method | MAE (m³/t) | RMSE (m³/t) | MAPE (%) | WMAPE (%) | R² | Adj. R² | Test Score (1−MAPE) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Green WF | K-means + AdaBoost (default, base) | 1,344.9 | 2,104.0 | 686.3 | 90.2 | 0.159 | 0.155 | −5.863 (−586.3%) |
+| Green WF | Hierarchical + AdaBoost (default, base) | 1,467.9 | 2,369.1 | 916.9 | 98.4 | −0.066 | −0.072 | −8.169 (−816.9%) |
+| Green WF | Global AdaBoost (default) | 2,817.1 | 3,765.9 | 1,840.6 | 188.9 | −1.694 | −1.708 | −17.406 (−1,740.6%) |
+| Green WF | K-means + AdaBoost (CV-tuned) | 758.4 | 1,680.4 | 223.5 | 50.8 | 0.464 | 0.461 | −1.235 (−123.5%) |
+| Green WF | Linear Regression (baseline) | 1,034.4 | 2,143.8 | 631.1 | 69.4 | 0.127 | 0.122 | −5.311 (−531.1%) |
+| Green WF | Random Forest (CV-tuned) | 600.0 | 1,547.9 | 176.0 | 40.2 | 0.545 | 0.542 | −0.760 (−76.0%) |
+| Green WF | XGBoost (optional, CV-tuned) | 652.3 | 1,592.5 | 216.8 | 43.7 | 0.518 | 0.516 | −1.168 (−116.8%) |
+| Blue WF | K-means + AdaBoost (default, base) | 394.5 | 558.6 | 6,257.7 | 76.6 | 0.631 | 0.629 | −61.577 (−6,157.7%) |
+| Blue WF | Hierarchical + AdaBoost (default, base) | 386.6 | 559.0 | 5,980.2 | 75.1 | 0.630 | 0.628 | −58.802 (−5,880.2%) |
+| Blue WF | Global AdaBoost (default) | 488.7 | 650.2 | 7,663.6 | 94.9 | 0.500 | 0.498 | −75.636 (−7,563.6%) |
+| Blue WF | K-means + AdaBoost (CV-tuned) | 171.3 | 392.6 | 1,334.9 | 33.3 | 0.818 | 0.817 | −12.349 (−1,234.9%) |
+| Blue WF | Linear Regression (baseline) | 348.3 | 682.3 | 3,515.8 | 67.6 | 0.450 | 0.447 | −34.158 (−3,415.8%) |
+| Blue WF | Random Forest (CV-tuned) | 130.1 | 351.4 | 930.1 | 25.3 | 0.854 | 0.853 | −8.301 (−830.1%) |
+| Blue WF | XGBoost (optional, CV-tuned) | 146.1 | 361.3 | 1,113.8 | 28.4 | 0.846 | 0.845 | −10.138 (−1,013.8%) |
+| Total WF | K-means + AdaBoost (default, base) | 1,430.3 | 2,299.1 | 104.8 | 71.3 | 0.242 | 0.238 | −0.048 (−4.8%) |
+| Total WF | Hierarchical + AdaBoost (default, base) | 1,458.1 | 2,425.7 | 104.3 | 72.7 | 0.156 | 0.152 | −0.043 (−4.3%) |
+| Total WF | Global AdaBoost (default) | 2,281.0 | 3,128.9 | 188.0 | 113.7 | −0.403 | −0.411 | −0.880 (−88.0%) |
+| Total WF | K-means + AdaBoost (CV-tuned) | 812.0 | 1,768.6 | 46.0 | 40.5 | 0.552 | 0.549 | 0.540 (54.0%) |
+| Total WF | Linear Regression (baseline) | 1,159.1 | 2,261.3 | 71.0 | 57.8 | 0.267 | 0.263 | 0.290 (29.0%) |
+| Total WF | Random Forest (CV-tuned) | 604.5 | 1,531.0 | 28.1 | 30.1 | 0.664 | 0.662 | 0.719 (71.9%) |
+| Total WF | XGBoost (optional, CV-tuned) | 674.1 | 1,608.2 | 33.8 | 33.6 | 0.629 | 0.627 | 0.662 (66.2%) |
 
-**Blue WF MAPE.** Blue WF is near zero for many rainfed cells, so small absolute
-errors become very large percentages. MAE, WMAPE and R² are the more reliable
-measures for blue.
+Paper reference (overall results, for comparison only): R² 0.52 green, 0.40 blue, 0.69 total.
+
+### Spatially separated 10° × 10° block 80:20 experiment (`n_train = 15,106` across 118 blocks; `n_test = 3,819` across 30 blocks; 0 overlapping blocks)
+
+Feature selection (`src/phase4_selection.py`), scaling, clustering, and CV tuning were repeated strictly on the 15,106 spatial-train rows (`results/metrics/phase5_spatial_comparison.csv`). Test R² drops substantially when predicting on unseen 10° geographic regions:
+- **Green WF:** Random Forest R² 0.545 → 0.275; XGBoost (optional) 0.518 → 0.277; Hierarchical+AdaBoost (tuned) 0.397 → 0.203; K-means+AdaBoost (tuned) 0.464 → 0.168.
+- **Blue WF:** Random Forest R² 0.854 → 0.628; XGBoost (optional) 0.846 → 0.543; Hierarchical+AdaBoost (tuned) 0.814 → 0.415; K-means+AdaBoost (tuned) 0.818 → 0.307.
+- **Total WF:** XGBoost (optional) R² 0.629 → 0.394; Random Forest 0.664 → 0.371; K-means+AdaBoost (tuned) 0.552 → 0.344; Hierarchical+AdaBoost (tuned) 0.428 → 0.303.
+
+**Near-zero MAPE behaviour.** Although no rows have exact zero targets, 314 random-test rows for `blue_wf` (and 10 for `green_wf`) have values `< 10 m³/t`, causing MAPE to exceed 100% and making Test Score (`1 − MAPE`) negative. Excluding `< 10 m³/t` reduces `blue_wf` Random Forest MAPE from 930.1% to 60.9% (and K-means+AdaBoost tuned from 1,334.9% to 94.1%). MAE, RMSE, WMAPE, MedianAPE, and R² remain well-behaved across all targets.
 
 ---
 
@@ -293,10 +311,10 @@ measures for blue.
 
 | RQ | Finding |
 |---|---|
-| RQ1: can ML predict wheat WF? | **TODO** after section 10 is regenerated. |
-| RQ2: does clustering help? | **TODO** (compare clustered models with the global baseline). |
-| RQ3: K-means vs hierarchical | **TODO** |
-| RQ4: accuracy per target | **TODO** |
+| RQ1: can ML predict wheat WF? | **Yes.** Under 80:20 random evaluation, tuned Random Forest reaches R² = 0.545 (green), 0.854 (blue), 0.664 (total), and tuned K-means+AdaBoost reaches R² = 0.464, 0.818, 0.552 (outperforming Linear Regression R² = 0.127, 0.450, 0.267). Under strict 10° spatial-block holdout, performance drops (R² = 0.275–0.277 green, 0.628 blue, 0.371–0.394 total), showing spatial autocorrelation inflates random-split scores. |
+| RQ2: does clustering help? | **Yes for AdaBoost.** Clustering improves AdaBoost dramatically over a single global AdaBoost model on all three targets: default global AdaBoost R² = −1.694 / 0.500 / −0.403 vs default K-means+AdaBoost 0.159 / 0.631 / 0.242; tuned global AdaBoost R² = 0.133 / 0.756 / 0.321 vs tuned K-means+AdaBoost 0.464 / 0.818 / 0.552. However, unclustered tuned Random Forest still outperforms cluster-wise AdaBoost overall. |
+| RQ3: K-means vs hierarchical | **K-means is stronger on random splits; Ward hierarchical is more robust on spatial-block green/blue.** On random 80:20, K-means outperforms Ward for both default (R² 0.159 vs −0.066 green, 0.631 vs 0.630 blue, 0.242 vs 0.156 total) and tuned AdaBoost (0.464 vs 0.397 green, 0.818 vs 0.814 blue, 0.552 vs 0.428 total) because Ward creates imbalanced small clusters (e.g., 372 and 380 rows). On 10° spatial blocks, tuned Hierarchical slightly beats K-means on green (0.203 vs 0.168) and blue (0.415 vs 0.307). |
+| RQ4: accuracy per target | **Blue WF has the highest R² (0.854 RF, 0.818 K-means AdaBoost tuned), followed by Total WF (0.664 RF, 0.552) and Green WF (0.545 RF, 0.464).** Conversely, MAPE is worst for Blue WF (930%–6,258%) because of near-zero cells (`< 10 m³/t`), whereas Total WF has the cleanest percentage errors (28.1% MAPE / 30.1% WMAPE for RF). |
 
 ---
 
@@ -351,13 +369,20 @@ the committed master table:
 
 ```powershell
 python scripts\05d_build_features_from_master.py
-python scripts\06_select_features.py --target all
 python scripts\06c_engineer_features.py
 python scripts\06d_investigate_engineered.py
 python scripts\06e_spot_check_engineered.py
 python scripts\06f_phase4_select.py
 python scripts\06g_phase4_stability.py
+python scripts\07_cluster.py --target all
+python scripts\08_train_models.py --target all
+python scripts\08b_phase5_experiments.py --target all
+python scripts\09b_baseline.py
+python scripts\09_evaluate.py --target all
+python scripts\09c_final_metrics.py
+python scripts\10_report_figures.py
+python scripts\09d_phase5_validate.py
 python -m pytest tests
 ```
 
-Then re-run the modelling stages (07, 08, 09b, 09, 09c) for each target.
+Or run the entire downstream pipeline end-to-end with `python scripts/run_all.py`.

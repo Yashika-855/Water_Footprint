@@ -59,7 +59,10 @@ def _save(fig, out_dir: Path, name: str) -> None:
 # #2 missing-value report
 # --------------------------------------------------------------------------- #
 def missing_value_report(cfg: dict) -> None:
-    path = Path(cfg["paths"]["processed"]) / "features_full.csv"
+    proc = Path(cfg["paths"]["processed"])
+    path = proc / "features_full_plus_eng.csv"
+    if not path.exists():
+        path = proc / "features_full.csv"
     if not path.exists():
         log.warning("%s missing - skipping missing-value report", path.name)
         return
@@ -84,23 +87,32 @@ def cluster_size_chart(cfg: dict) -> None:
         log.warning("%s missing - run 07_cluster.py first", path.name)
         return
     cs = pd.read_csv(path)
-    pivot = cs.pivot(index="cluster", columns="method", values="n").fillna(0)
-    clusters = pivot.index.to_numpy()
-    methods = [m for m in ("kmeans", "hierarchical") if m in pivot.columns]
-    width = 0.38
-    fig, ax = plt.subplots(figsize=(5.2, 3.4))
-    for i, m in enumerate(methods):
-        x = np.arange(len(clusters)) + (i - (len(methods) - 1) / 2) * (width + 0.03)
-        bars = ax.bar(x, pivot[m].to_numpy(), width, color=METHOD_COLOR[m], label=m)
-        ax.bar_label(bars, fmt="%d", fontsize=7, color=MUTED, padding=2)
-    ax.set_xticks(np.arange(len(clusters)))
-    ax.set_xticklabels([f"Cluster {int(c)}" for c in clusters])
-    ax.set_ylabel("Training locations")
-    ax.set_title("Cluster sizes (K = 5)")
-    ax.legend(frameon=False)
-    _style(ax)
-    ax.grid(axis="x", visible=False)
-    _save(fig, Path(cfg["paths"]["figures"]), "cluster_sizes.png")
+    subsets = [(t, g) for t, g in cs.groupby("target")] if "target" in cs.columns else [(None, cs)]
+    for target_name, sub in subsets:
+        pivot = sub.pivot(index="cluster", columns="method", values="n").fillna(0)
+        clusters = pivot.index.to_numpy()
+        methods = [m for m in ("kmeans", "hierarchical") if m in pivot.columns]
+        width = 0.38
+        fig, ax = plt.subplots(figsize=(5.2, 3.4))
+        for i, m in enumerate(methods):
+            x = np.arange(len(clusters)) + (i - (len(methods) - 1) / 2) * (width + 0.03)
+            bars = ax.bar(x, pivot[m].to_numpy(), width, color=METHOD_COLOR[m], label=m)
+            ax.bar_label(bars, fmt="%d", fontsize=7, color=MUTED, padding=2)
+        ax.set_xticks(np.arange(len(clusters)))
+        ax.set_xticklabels([f"Cluster {int(c)}" for c in clusters])
+        ax.set_ylabel("Training locations")
+        title_suffix = f" - {target_name}" if target_name else ""
+        ax.set_title(f"Cluster sizes (K = 5){title_suffix}")
+        ax.legend(frameon=False)
+        _style(ax)
+        ax.grid(axis="x", visible=False)
+        out_name = f"cluster_sizes_{target_name}.png" if target_name else "cluster_sizes.png"
+        _save(fig, Path(cfg["paths"]["figures"]), out_name)
+        if target_name in (None, "total_wf"):
+            _save(fig, Path(cfg["paths"]["figures"]), "cluster_sizes.png") if target_name is None else None
+            if target_name == "total_wf":
+                fig_dir = Path(cfg["paths"]["figures"])
+                (fig_dir / "cluster_sizes.png").write_bytes((fig_dir / out_name).read_bytes())
 
 
 # --------------------------------------------------------------------------- #
@@ -210,12 +222,12 @@ def spatial_maps(cfg: dict, target: str, method: str, pred: pd.DataFrame,
 # --------------------------------------------------------------------------- #
 def model_importance(cfg: dict, target: str, method: str, top_n: int = 20) -> None:
     mpath = Path(cfg["paths"]["models"]) / f"adaboost_{method}_{target}.joblib"
-    fpath = Path(cfg["paths"]["processed"]) / "selected_features.json"
-    if not (mpath.exists() and fpath.exists()):
-        log.warning("model or selected_features.json missing for %s - skipping", target)
+    from src.phase5_modeling import load_selected_features
+    if not mpath.exists():
+        log.warning("model missing for %s - skipping", target)
         return
     bundle = joblib.load(mpath)
-    feats = json.loads(fpath.read_text())[target]
+    feats = load_selected_features(cfg)[target]
     imps = [m.feature_importances_ for m in bundle["models"].values()]
     if not imps:
         imps = [bundle["fallback"].feature_importances_]

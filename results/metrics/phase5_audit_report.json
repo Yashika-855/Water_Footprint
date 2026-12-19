@@ -1,0 +1,73 @@
+{
+  "datasets": {
+    "master_wheat_dataset": {
+      "rows": 18925,
+      "cols": 232,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "duplicate_coords": 0
+    },
+    "features_full_plus_eng": {
+      "rows": 18925,
+      "cols": 215,
+      "missing_values": 0,
+      "duplicate_rows": 0,
+      "duplicate_coords": 0
+    }
+  },
+  "leakage_checks": {
+    "random_green_wf": {
+      "n_train": 15140,
+      "n_test": 3785,
+      "train_test_row_overlap": 0,
+      "max_abs_train_scaled_mean": 3.463543850666803e-16,
+      "n_selected_features": 20
+    },
+    "spatial_green_wf": {
+      "n_train": 15106,
+      "n_test": 3819,
+      "train_test_row_overlap": 0,
+      "train_test_block_overlap": 0,
+      "n_train_blocks": 118,
+      "n_test_blocks": 30,
+      "n_selected_features": 20
+    },
+    "random_blue_wf": {
+      "n_train": 15140,
+      "n_test": 3785,
+      "train_test_row_overlap": 0,
+      "max_abs_train_scaled_mean": 5.594233428177275e-16,
+      "n_selected_features": 20
+    },
+    "spatial_blue_wf": {
+      "n_train": 15106,
+      "n_test": 3819,
+      "train_test_row_overlap": 0,
+      "train_test_block_overlap": 0,
+      "n_train_blocks": 118,
+      "n_test_blocks": 30,
+      "n_selected_features": 20
+    },
+    "random_total_wf": {
+      "n_train": 15140,
+      "n_test": 3785,
+      "train_test_row_overlap": 0,
+      "max_abs_train_scaled_mean": 5.594233428177275e-16,
+      "n_selected_features": 20
+    },
+    "spatial_total_wf": {
+      "n_train": 15106,
+      "n_test": 3819,
+      "train_test_row_overlap": 0,
+      "train_test_block_overlap": 0,
+      "n_train_blocks": 118,
+      "n_test_blocks": 30,
+      "n_selected_features": 20
+    }
+  },
+  "prediction_recomputation_checks": {
+    "files_verified": 54,
+    "max_abs_r2_discrepancy": 4.440892098500626e-16,
+    "max_abs_mae_discrepancy": 2.2737367544323206e-13
+  }
+}

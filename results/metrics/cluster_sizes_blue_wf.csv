@@ -1,0 +1,11 @@
+target,method,cluster,n,share
+blue_wf,kmeans,0,6223,0.411
+blue_wf,kmeans,1,2302,0.152
+blue_wf,kmeans,2,2999,0.1981
+blue_wf,kmeans,3,1485,0.0981
+blue_wf,kmeans,4,2131,0.1408
+blue_wf,hierarchical,0,2913,0.1924
+blue_wf,hierarchical,1,1420,0.0938
+blue_wf,hierarchical,2,6371,0.4208
+blue_wf,hierarchical,3,2292,0.1514
+blue_wf,hierarchical,4,2144,0.1416

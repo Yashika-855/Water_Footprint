@@ -1,0 +1,204 @@
+{
+  "random": {
+    "green_wf": {
+      "random_forest": {
+        "n_estimators": 180,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      }
+    },
+    "blue_wf": {
+      "random_forest": {
+        "n_estimators": 180,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      }
+    },
+    "total_wf": {
+      "random_forest": {
+        "n_estimators": 180,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      }
+    }
+  },
+  "spatial_block": {
+    "green_wf": {
+      "random_forest": {
+        "n_estimators": 180,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      }
+    },
+    "blue_wf": {
+      "random_forest": {
+        "n_estimators": 120,
+        "max_depth": 12,
+        "min_samples_leaf": 3,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 80,
+        "learning_rate": 0.3,
+        "base_max_depth": 5,
+        "loss": "linear"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 80,
+        "learning_rate": 0.3,
+        "base_max_depth": 5,
+        "loss": "linear"
+      }
+    },
+    "total_wf": {
+      "random_forest": {
+        "n_estimators": 180,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt"
+      },
+      "adaboost_global": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "xgboost_optional": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "adaboost_kmeans": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      },
+      "adaboost_hierarchical": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "base_max_depth": 6,
+        "loss": "square"
+      }
+    }
+  }
+}

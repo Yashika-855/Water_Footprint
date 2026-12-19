@@ -1,0 +1,11 @@
+target,method,cluster,n,share
+total_wf,kmeans,0,1469,0.097
+total_wf,kmeans,1,1640,0.1083
+total_wf,kmeans,2,8152,0.5384
+total_wf,kmeans,3,1563,0.1032
+total_wf,kmeans,4,2316,0.153
+total_wf,hierarchical,0,9815,0.6483
+total_wf,hierarchical,1,3015,0.1991
+total_wf,hierarchical,2,1356,0.0896
+total_wf,hierarchical,3,380,0.0251
+total_wf,hierarchical,4,574,0.0379
