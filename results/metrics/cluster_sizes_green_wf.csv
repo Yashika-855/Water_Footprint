@@ -1,0 +1,11 @@
+target,method,cluster,n,share
+green_wf,kmeans,0,1555,0.1027
+green_wf,kmeans,1,7561,0.4994
+green_wf,kmeans,2,2300,0.1519
+green_wf,kmeans,3,1565,0.1034
+green_wf,kmeans,4,2159,0.1426
+green_wf,hierarchical,0,2725,0.18
+green_wf,hierarchical,1,9377,0.6194
+green_wf,hierarchical,2,2286,0.151
+green_wf,hierarchical,3,372,0.0246
+green_wf,hierarchical,4,380,0.0251

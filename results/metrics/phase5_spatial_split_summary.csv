@@ -1,0 +1,4 @@
+target,block_deg,n_total_rows,n_train_rows,n_test_rows,n_train_blocks,n_test_blocks,overlapping_blocks
+green_wf,10,18925,15106,3819,118,30,0
+blue_wf,10,18925,15106,3819,118,30,0
+total_wf,10,18925,15106,3819,118,30,0

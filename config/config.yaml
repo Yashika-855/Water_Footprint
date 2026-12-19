@@ -129,3 +129,25 @@ model:
 evaluation:
   metrics: [MAE, MSE, RMSE, MAPE, R2, test_score]
   mape_as_percent: true            # README sec. 15 defines MAPE x 100
+  mape_min_abs_true: 1.0e-6        # exclude |y| <= threshold from MAPE only
+  blue_sensitivity_min_true: 10.0  # secondary MAPE sensitivity check for near-zero blue WF
+
+phase5:
+  use_phase4_features: true        # integrate metadata/phase4_selected_features.json
+  cv_folds: 5
+  spatial_block_deg: 10
+  spatial_test_size: 0.2
+  min_cluster_size: 20
+  tuning:
+    adaboost:
+      - {n_estimators: 50,  learning_rate: 1.0,  base_max_depth: 3, loss: linear}
+      - {n_estimators: 80,  learning_rate: 0.3,  base_max_depth: 5, loss: linear}
+      - {n_estimators: 100, learning_rate: 0.1,  base_max_depth: 6, loss: square}
+    random_forest:
+      - {n_estimators: 120, max_depth: 12,   min_samples_leaf: 3, max_features: sqrt}
+      - {n_estimators: 180, max_depth: 20,   min_samples_leaf: 2, max_features: sqrt}
+      - {n_estimators: 180, max_depth: null, min_samples_leaf: 2, max_features: 0.7}
+    xgboost:
+      - {n_estimators: 200, max_depth: 5, learning_rate: 0.05, subsample: 0.8, colsample_bytree: 0.8}
+      - {n_estimators: 300, max_depth: 6, learning_rate: 0.05, subsample: 0.8, colsample_bytree: 0.8}
+      - {n_estimators: 300, max_depth: 6, learning_rate: 0.10, subsample: 0.8, colsample_bytree: 0.8}
